@@ -1,0 +1,17 @@
+{
+  "currentRelease": "0.9.91",
+  "releases": [
+    {
+      "version": "0.9.91",
+      "updateTo": {
+        "version": "0.9.91",
+        "name": "Dash 0.9.91 beta",
+        "notes": "• Dash can now check for beta updates and install them when you’re ready.\n• The Tasks list and its detail panel have more breathing room.",
+        "pub_date": "2027-01-01T15:46:09.912Z",
+        "url": "https://github.com/alexpavluck/dash-beta/releases/download/beta-v0.9.91/Dash-0.9.91-arm64-beta.zip",
+        "sha256": "1af0be4b5ff3b6174788dec76d734d0fdebf7f308520f0459d143abc3b2e6dcb",
+        "size": 129155169
+      }
+    }
+  ]
+}
