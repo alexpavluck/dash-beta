@@ -1,16 +1,16 @@
 {
-  "currentRelease": "0.9.92",
+  "currentRelease": "0.9.93",
   "releases": [
     {
-      "version": "0.9.92",
+      "version": "0.9.93",
       "updateTo": {
-        "version": "0.9.92",
-        "name": "Dash 0.9.92 beta",
-        "notes": "• Pick a color for each calendar from the Calendar sidebar. Choose a preset or a custom color, or restore the Google Calendar color. Changes stay on this Mac.",
-        "pub_date": "2027-01-02T02:34:27.555Z",
-        "url": "https://github.com/alexpavluck/dash-beta/releases/download/beta-v0.9.92/Dash-0.9.92-arm64-beta.zip",
-        "sha256": "eadfff3c3af237f23fac5246e3d4c00bfc1ab8ce3565ce976184284dc7ab362d",
-        "size": 129156234
+        "version": "0.9.93",
+        "name": "Dash 0.9.93 beta",
+        "notes": "• Choose calendar colors from a smaller two-row palette.\n• See which model generated an email summary or Writing Coach review.",
+        "pub_date": "2027-01-02T16:17:32.455Z",
+        "url": "https://github.com/alexpavluck/dash-beta/releases/download/beta-v0.9.93/Dash-0.9.93-arm64-beta.zip",
+        "sha256": "8a154e4a8596e4423e17d1f38b5341f67c14441f659d43d41f2a9737b9371c42",
+        "size": 129156170
       }
     }
   ]
